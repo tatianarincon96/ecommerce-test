@@ -1,0 +1,23 @@
+meta {
+  name: nueva-orden
+  type: http
+  seq: 1
+}
+
+post {
+  url: http://localhost:8080/orders
+  body: json
+  auth: inherit
+}
+
+body:json {
+  { 
+    "productId": "p-128", 
+    "customerId": "c-456" 
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

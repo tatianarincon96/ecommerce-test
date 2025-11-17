@@ -1,0 +1,16 @@
+meta {
+  name: obtener-orden-by-id
+  type: http
+  seq: 2
+}
+
+get {
+  url: http://localhost:8081/orders/b15f4a33-82eb-426f-9927-44ce6b8c7cce
+  body: none
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}
